@@ -1,0 +1,4 @@
+Welcome to the ageofwarringempirehack wiki!
+Today we will see about the game which has featured as the top grossing game in the past. The name is Age of warring empire. This game is a competitive game and players from all over the world are fighting in this game. A site introduced their tool to hack this game. [online age of warring empire hack](http://lifeandgamehacks.com/age-of-warring-empire-hack-unlimited-resourceswood-metal-stone-food/) which can be used without any software to install. Also [offline age of warring empire hack tool](http://lifeandgamehacks.com/age-of-warring-empire-hack-unlimited-resourceswood-metal-stone-food/) is available for this game. Hack your resources for free.
+
+> Do check other hacks.
